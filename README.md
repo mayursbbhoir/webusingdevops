@@ -1,2 +1,2 @@
-# webusingdevops
-This is website development project using DevOps 
+# devproject-
+This is the HTML And CSS Based Web Project. 
